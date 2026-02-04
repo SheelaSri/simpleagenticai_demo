@@ -1,0 +1,10 @@
+openai>=1.6.0
+fastapi
+uvicorn
+streamlit
+pandas
+python-dotenv
+requests
+
+pydantic>=2.0
+pydantic-settings>=2.0
